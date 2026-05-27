@@ -64,7 +64,7 @@
     ]
   },
   "dependencies": {
-    "@actions/core": "^1.9.1",
+    "@actions/core": "^1.11.1",
     "@actions/github": "^5.0.3",
     "@octokit/rest": "^18.12.0",
     "@octokit/auth-app": "^3.6.1"
@@ -80,6 +80,6 @@
     "license-checker": "^25.0.1",
     "pinst": "^3.0.0",
     "prettier": "^2.7.1",
-    "tap": "^16.3.0"
+    "tap": "^21.7.4"
   }
 }
